@@ -26,7 +26,9 @@ pipeline {
 
         stage('Package') {
             steps {
-                sh 'echo "Packing completed successfully"'
+                sh '''
+                python setup.py bdist_wheel
+                '''
             }
         }
     }
