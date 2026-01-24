@@ -12,7 +12,8 @@ pipeline {
             steps {
                 sh '''
                 python --version
-                pip install --user pytest
+                python -m ensurepip --user
+                python -m  pip install --user pytest
                 '''
             }
         }
