@@ -10,7 +10,10 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                sh 'python --version'
+                sh '''
+                python --version
+                pip install --user pytest
+                '''
             }
         }
 
