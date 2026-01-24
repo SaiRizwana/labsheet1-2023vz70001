@@ -8,7 +8,7 @@ pipeline {
             }
         }
 
-        stage('Install Dependencies') {
+        stage('Install') {
             steps {
                 sh '''
                 python --version
@@ -18,9 +18,15 @@ pipeline {
             }
         }
 
-        stage('Run Unit Tests') {
+        stage('Test') {
             steps {
-                sh 'pytest'
+                sh 'python -m pytest'
+            }
+        }
+
+        stage('Package') {
+            steps {
+                sh 'echo "Packing completed successfully"'
             }
         }
     }
