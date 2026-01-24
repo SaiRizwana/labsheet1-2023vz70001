@@ -14,6 +14,7 @@ pipeline {
                 python --version
                 python -m ensurepip --user
                 python -m  pip install --user pytest
+                python -m pip install --user wheel
                 '''
             }
         }
